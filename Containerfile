@@ -2,7 +2,7 @@
 ARG BASE_IMAGE=ghcr.io/ublue-os/bazzite-nvidia-open
 #argument for tag (e.g :latest , :staging) or digest (@sha256:1234abcd...) --mh
 #default is ARG TAG_OR_DIGEST=:latest  --mh
-ARG TAG_OR_DIGEST=stable
+ARG TAG_OR_DIGEST=:stable
 #ARG TAG_OR_DIGEST=:stable-44.20261026
 
 
